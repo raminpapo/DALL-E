@@ -1,0 +1,145 @@
+{
+  "generator_version": "1.0.0",
+  "repo_name": "DALL-E",
+  "repo_source": "git@github.com:openai/DALL-E",
+  "repo_fingerprint": "5be4b236bc3ade6943662354117a0e83752cc322",
+  "commit_sha": "5be4b236bc3ade6943662354117a0e83752cc322",
+  "commit_date": "2021-03-30 23:28:59 -0700",
+  "scan_timestamp": "2025-11-18T00:00:00Z",
+  "generation_complete_timestamp": "2025-11-18T01:00:00Z",
+  "file_count": 10,
+  "docs_count": 26,
+  "bytes_written": 228352,
+  "words_estimated": 32000,
+  "file_inventory": [
+    {
+      "path": "LICENSE",
+      "type": "text",
+      "size_category": "small",
+      "documented": true,
+      "docs_file": "docs/LICENSE_docs.md",
+      "keywords_file": "docs/LICENSE_kw.md"
+    },
+    {
+      "path": "README.md",
+      "type": "text",
+      "size_category": "small",
+      "documented": true,
+      "docs_file": "docs/README_docs.md",
+      "keywords_file": "docs/README_kw.md"
+    },
+    {
+      "path": "model_card.md",
+      "type": "text",
+      "size_category": "small",
+      "documented": true,
+      "docs_file": "docs/model_card_docs.md",
+      "keywords_file": "docs/model_card_kw.md"
+    },
+    {
+      "path": "requirements.txt",
+      "type": "text",
+      "size_category": "small",
+      "documented": true,
+      "docs_file": "docs/requirements_docs.md",
+      "keywords_file": "docs/requirements_kw.md"
+    },
+    {
+      "path": "setup.py",
+      "type": "text",
+      "size_category": "small",
+      "documented": true,
+      "docs_file": "docs/setup_docs.md",
+      "keywords_file": "docs/setup_kw.md"
+    },
+    {
+      "path": "dall_e/__init__.py",
+      "type": "text",
+      "size_category": "small",
+      "documented": true,
+      "docs_file": "docs/dall_e/__init___py_docs.md",
+      "keywords_file": "docs/dall_e/__init___py_kw.md"
+    },
+    {
+      "path": "dall_e/decoder.py",
+      "type": "text",
+      "size_category": "small",
+      "documented": true,
+      "docs_file": "docs/dall_e/decoder_py_docs.md",
+      "keywords_file": "docs/dall_e/decoder_py_kw.md"
+    },
+    {
+      "path": "dall_e/encoder.py",
+      "type": "text",
+      "size_category": "small",
+      "documented": true,
+      "docs_file": "docs/dall_e/encoder_py_docs.md",
+      "keywords_file": "docs/dall_e/encoder_py_kw.md"
+    },
+    {
+      "path": "dall_e/utils.py",
+      "type": "text",
+      "size_category": "small",
+      "documented": true,
+      "docs_file": "docs/dall_e/utils_py_docs.md",
+      "keywords_file": "docs/dall_e/utils_py_kw.md"
+    },
+    {
+      "path": "notebooks/usage.ipynb",
+      "type": "text",
+      "size_category": "small",
+      "documented": true,
+      "docs_file": "docs/notebooks/usage_ipynb_docs.md",
+      "keywords_file": "docs/notebooks/usage_ipynb_kw.md"
+    }
+  ],
+  "documentation_files": [
+    "docs/manifest.json",
+    "docs/index.md",
+    "docs/keywords.md",
+    "docs/comprehensive_book.md",
+    "docs/verification_report.md",
+    "docs/README.md",
+    "docs/LICENSE_docs.md",
+    "docs/LICENSE_kw.md",
+    "docs/README_docs.md",
+    "docs/README_kw.md",
+    "docs/model_card_docs.md",
+    "docs/model_card_kw.md",
+    "docs/requirements_docs.md",
+    "docs/requirements_kw.md",
+    "docs/setup_docs.md",
+    "docs/setup_kw.md",
+    "docs/dall_e/__init___py_docs.md",
+    "docs/dall_e/__init___py_kw.md",
+    "docs/dall_e/encoder_py_docs.md",
+    "docs/dall_e/encoder_py_kw.md",
+    "docs/dall_e/decoder_py_docs.md",
+    "docs/dall_e/decoder_py_kw.md",
+    "docs/dall_e/utils_py_docs.md",
+    "docs/dall_e/utils_py_kw.md",
+    "docs/notebooks/usage_ipynb_docs.md",
+    "docs/notebooks/usage_ipynb_kw.md"
+  ],
+  "checksums": {},
+  "errors": [],
+  "warnings": [
+    "setup.py declares license='BSD' but actual LICENSE is Modified MIT",
+    "setup.py uses HTTP instead of HTTPS for repository URL",
+    "requirements.txt has no version pinning",
+    "dall_e/__init__.py uses torch.load() which has security implications"
+  ],
+  "summary": {
+    "total_repository_files": 10,
+    "files_documented": 10,
+    "documentation_coverage": "100%",
+    "total_documentation_files": 26,
+    "per_file_docs": 10,
+    "per_file_keywords": 10,
+    "global_indexes": 3,
+    "reports": 2,
+    "manifests": 1,
+    "estimated_word_count": 32000,
+    "total_bytes": 228352
+  }
+}
